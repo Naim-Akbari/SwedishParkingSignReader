@@ -1,0 +1,27 @@
+
+/*
+  Localizable.strings
+  SwedishParkingSignReader (English)
+*/
+
+// MARK: - General
+"app_title" = "Parking Sign Reader";
+"disclaimer_text" = "Disclaimer: This app is for informational purposes only. Always obey posted signs.";
+
+// MARK: - Buttons
+"scan_new_sign_button_title" = "Scan New Sign";
+"scan_another_sign_button_title" = "Scan Another Sign";
+
+// MARK: - View States
+"analyzing_sign_message" = "Analyzing Sign...";
+"analysis_failed_message" = "Analysis Failed";
+
+// MARK: - Result Messages (Used in InterpretationService)
+"result_fee_required" = "💰 Fee Required Now";
+"result_not_allowed" = "❌ Parking NOT Allowed Now";
+"result_allowed" = "✅ Parking Seems OK Now";
+"result_conditional_fail" = "⚠️ Could Not Read Sign";
+
+// MARK: - Accessibility Labels (Used in ContentView)
+"placeholder_image_accessibility_label" = "Placeholder for parking sign scan.";
+"captured_image_accessibility_label" = "The captured image of a parking sign.";

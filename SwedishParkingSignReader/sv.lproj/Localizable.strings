@@ -1,0 +1,27 @@
+
+/*
+  Localizable.strings
+  SwedishParkingSignReader (Swedish)
+*/
+
+// MARK: - General
+"app_title" = "P-Skylt Läsare";
+"disclaimer_text" = "Friskrivning: Denna app är endast för informationsändamål. Följ alltid skyltar och lokala lagar.";
+
+// MARK: - Buttons
+"scan_new_sign_button_title" = "Skanna Ny Skylt";
+"scan_another_sign_button_title" = "Skanna en Till Skylt";
+
+// MARK: - View States
+"analyzing_sign_message" = "Analyserar Skylt...";
+"analysis_failed_message" = "Analys Misslyckades";
+
+// MARK: - Result Messages
+"result_fee_required" = "💰 Avgift Krävs Nu";
+"result_not_allowed" = "❌ Parkering Ej Tillåten Nu";
+"result_allowed" = "✅ Parkering Verkar OK Nu";
+"result_conditional_fail" = "⚠️ Kunde Inte Läsa Skylten";
+
+// MARK: - Accessibility Labels
+"placeholder_image_accessibility_label" = "Platshållare för skanning av P-skylt.";
+"captured_image_accessibility_label" = "Den fotograferade bilden av en P-skylt.";

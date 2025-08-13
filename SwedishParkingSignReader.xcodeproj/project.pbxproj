@@ -1,0 +1,586 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		6D2A88852E4CB3B3009EE26B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6D2A88322E4A52F5009EE26B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6D2A88392E4A52F5009EE26B;
+			remoteInfo = SwedishParkingSignReader;
+		};
+		6D2A88A42E4CF617009EE26B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6D2A88322E4A52F5009EE26B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6D2A88392E4A52F5009EE26B;
+			remoteInfo = SwedishParkingSignReader;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		6D2A883A2E4A52F5009EE26B /* SwedishParkingSignReader.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwedishParkingSignReader.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6D2A88812E4CB3B3009EE26B /* SwedishParkingSignReaderTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SwedishParkingSignReaderTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6D2A889E2E4CF617009EE26B /* SwedishParkingSignReaderUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SwedishParkingSignReaderUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		6D2A88AA2E4CF7F8009EE26B /* Exceptions for "SwedishParkingSignReaderTests" folder in "SwedishParkingSignReader" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"Mocks/AnalysisViewModel+Testing.swift",
+				Mocks/MockServices.swift,
+			);
+			target = 6D2A88392E4A52F5009EE26B /* SwedishParkingSignReader */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		6D2A883C2E4A52F5009EE26B /* SwedishParkingSignReader */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SwedishParkingSignReader;
+			sourceTree = "<group>";
+		};
+		6D2A88822E4CB3B3009EE26B /* SwedishParkingSignReaderTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				6D2A88AA2E4CF7F8009EE26B /* Exceptions for "SwedishParkingSignReaderTests" folder in "SwedishParkingSignReader" target */,
+			);
+			path = SwedishParkingSignReaderTests;
+			sourceTree = "<group>";
+		};
+		6D2A889F2E4CF617009EE26B /* SwedishParkingSignReaderUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SwedishParkingSignReaderUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6D2A88372E4A52F5009EE26B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6D2A887E2E4CB3B3009EE26B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6D2A889B2E4CF617009EE26B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6D2A88312E4A52F5009EE26B = {
+			isa = PBXGroup;
+			children = (
+				6D2A883C2E4A52F5009EE26B /* SwedishParkingSignReader */,
+				6D2A88822E4CB3B3009EE26B /* SwedishParkingSignReaderTests */,
+				6D2A889F2E4CF617009EE26B /* SwedishParkingSignReaderUITests */,
+				6D2A883B2E4A52F5009EE26B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6D2A883B2E4A52F5009EE26B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6D2A883A2E4A52F5009EE26B /* SwedishParkingSignReader.app */,
+				6D2A88812E4CB3B3009EE26B /* SwedishParkingSignReaderTests.xctest */,
+				6D2A889E2E4CF617009EE26B /* SwedishParkingSignReaderUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6D2A88392E4A52F5009EE26B /* SwedishParkingSignReader */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6D2A88452E4A52F6009EE26B /* Build configuration list for PBXNativeTarget "SwedishParkingSignReader" */;
+			buildPhases = (
+				6D2A88362E4A52F5009EE26B /* Sources */,
+				6D2A88372E4A52F5009EE26B /* Frameworks */,
+				6D2A88382E4A52F5009EE26B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6D2A883C2E4A52F5009EE26B /* SwedishParkingSignReader */,
+			);
+			name = SwedishParkingSignReader;
+			packageProductDependencies = (
+			);
+			productName = SwedishParkingSignReader;
+			productReference = 6D2A883A2E4A52F5009EE26B /* SwedishParkingSignReader.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6D2A88802E4CB3B3009EE26B /* SwedishParkingSignReaderTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6D2A88872E4CB3B3009EE26B /* Build configuration list for PBXNativeTarget "SwedishParkingSignReaderTests" */;
+			buildPhases = (
+				6D2A887D2E4CB3B3009EE26B /* Sources */,
+				6D2A887E2E4CB3B3009EE26B /* Frameworks */,
+				6D2A887F2E4CB3B3009EE26B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6D2A88862E4CB3B3009EE26B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6D2A88822E4CB3B3009EE26B /* SwedishParkingSignReaderTests */,
+			);
+			name = SwedishParkingSignReaderTests;
+			packageProductDependencies = (
+			);
+			productName = SwedishParkingSignReaderTests;
+			productReference = 6D2A88812E4CB3B3009EE26B /* SwedishParkingSignReaderTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6D2A889D2E4CF617009EE26B /* SwedishParkingSignReaderUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6D2A88A62E4CF617009EE26B /* Build configuration list for PBXNativeTarget "SwedishParkingSignReaderUITests" */;
+			buildPhases = (
+				6D2A889A2E4CF617009EE26B /* Sources */,
+				6D2A889B2E4CF617009EE26B /* Frameworks */,
+				6D2A889C2E4CF617009EE26B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6D2A88A52E4CF617009EE26B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6D2A889F2E4CF617009EE26B /* SwedishParkingSignReaderUITests */,
+			);
+			name = SwedishParkingSignReaderUITests;
+			packageProductDependencies = (
+			);
+			productName = SwedishParkingSignReaderUITests;
+			productReference = 6D2A889E2E4CF617009EE26B /* SwedishParkingSignReaderUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6D2A88322E4A52F5009EE26B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					6D2A88392E4A52F5009EE26B = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					6D2A88802E4CB3B3009EE26B = {
+						CreatedOnToolsVersion = 16.4;
+						LastSwiftMigration = 1640;
+						TestTargetID = 6D2A88392E4A52F5009EE26B;
+					};
+					6D2A889D2E4CF617009EE26B = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 6D2A88392E4A52F5009EE26B;
+					};
+				};
+			};
+			buildConfigurationList = 6D2A88352E4A52F5009EE26B /* Build configuration list for PBXProject "SwedishParkingSignReader" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				sv,
+			);
+			mainGroup = 6D2A88312E4A52F5009EE26B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6D2A883B2E4A52F5009EE26B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6D2A88392E4A52F5009EE26B /* SwedishParkingSignReader */,
+				6D2A88802E4CB3B3009EE26B /* SwedishParkingSignReaderTests */,
+				6D2A889D2E4CF617009EE26B /* SwedishParkingSignReaderUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6D2A88382E4A52F5009EE26B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6D2A887F2E4CB3B3009EE26B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6D2A889C2E4CF617009EE26B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6D2A88362E4A52F5009EE26B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6D2A887D2E4CB3B3009EE26B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6D2A889A2E4CF617009EE26B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6D2A88862E4CB3B3009EE26B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6D2A88392E4A52F5009EE26B /* SwedishParkingSignReader */;
+			targetProxy = 6D2A88852E4CB3B3009EE26B /* PBXContainerItemProxy */;
+		};
+		6D2A88A52E4CF617009EE26B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6D2A88392E4A52F5009EE26B /* SwedishParkingSignReader */;
+			targetProxy = 6D2A88A42E4CF617009EE26B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6D2A88432E4A52F6009EE26B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = M5W7HL3K46;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6D2A88442E4A52F6009EE26B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = M5W7HL3K46;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6D2A88462E4A52F6009EE26B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M5W7HL3K46;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app uses the camera to scan and interpret parking signs.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "This app uses your location to check if current time-based parking rules apply.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.littledeveloper.SwedishParkingSignReader;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6D2A88472E4A52F6009EE26B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M5W7HL3K46;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app uses the camera to scan and interpret parking signs.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "This app uses your location to check if current time-based parking rules apply.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.littledeveloper.SwedishParkingSignReader;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6D2A88882E4CB3B3009EE26B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M5W7HL3K46;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.littledeveloper.SwedishParkingSignReaderTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SwedishParkingSignReader.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SwedishParkingSignReader";
+			};
+			name = Debug;
+		};
+		6D2A88892E4CB3B3009EE26B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M5W7HL3K46;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.littledeveloper.SwedishParkingSignReaderTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SwedishParkingSignReader.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SwedishParkingSignReader";
+			};
+			name = Release;
+		};
+		6D2A88A72E4CF617009EE26B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M5W7HL3K46;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.littledeveloper.SwedishParkingSignReaderUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SwedishParkingSignReader;
+			};
+			name = Debug;
+		};
+		6D2A88A82E4CF617009EE26B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M5W7HL3K46;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.littledeveloper.SwedishParkingSignReaderUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SwedishParkingSignReader;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6D2A88352E4A52F5009EE26B /* Build configuration list for PBXProject "SwedishParkingSignReader" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6D2A88432E4A52F6009EE26B /* Debug */,
+				6D2A88442E4A52F6009EE26B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6D2A88452E4A52F6009EE26B /* Build configuration list for PBXNativeTarget "SwedishParkingSignReader" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6D2A88462E4A52F6009EE26B /* Debug */,
+				6D2A88472E4A52F6009EE26B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6D2A88872E4CB3B3009EE26B /* Build configuration list for PBXNativeTarget "SwedishParkingSignReaderTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6D2A88882E4CB3B3009EE26B /* Debug */,
+				6D2A88892E4CB3B3009EE26B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6D2A88A62E4CF617009EE26B /* Build configuration list for PBXNativeTarget "SwedishParkingSignReaderUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6D2A88A72E4CF617009EE26B /* Debug */,
+				6D2A88A82E4CF617009EE26B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6D2A88322E4A52F5009EE26B /* Project object */;
+}
